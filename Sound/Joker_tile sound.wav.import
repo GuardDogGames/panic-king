@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c7yk3s7boihm1"
+path="res://.godot/imported/Joker_tile sound.wav-3c293aa388a75af80d8e612c16b28d28.sample"
+
+[deps]
+
+source_file="res://Sound/Joker_tile sound.wav"
+dest_files=["res://.godot/imported/Joker_tile sound.wav-3c293aa388a75af80d8e612c16b28d28.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

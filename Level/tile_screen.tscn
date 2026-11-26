@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://6mbhjg8dle3s"]
+
+[ext_resource type="Script" uid="uid://cqmv84k4xap18" path="res://Level/tile_screen.gd" id="1_iploq"]
+[ext_resource type="Texture2D" uid="uid://dt33f26g7omhf" path="res://Tiles/Angel.png" id="2_rt2mm"]
+[ext_resource type="FontFile" uid="uid://dkkmxi4045g2i" path="res://Fonts/pixel.ttf" id="2_udstn"]
+[ext_resource type="AudioStream" uid="uid://ciotku7sh81o6" path="res://Sound/Menu music.wav" id="4_56bum"]
+
+[node name="Tile Screen" type="Control" unique_id=1748219139]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_iploq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1333753398]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 200.0
+color = Color(0.2, 0.23529412, 0.34117648, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1686080391]
+layout_mode = 0
+offset_top = 69.0
+offset_right = 200.0
+offset_bottom = 109.0
+color = Color(0.69411767, 0.24313726, 0.3254902, 1)
+
+[node name="Angel" type="Sprite2D" parent="." unique_id=952664785]
+position = Vector2(35, 150)
+scale = Vector2(3, 3)
+texture = ExtResource("2_rt2mm")
+
+[node name="Angel2" type="Sprite2D" parent="." unique_id=1036707579]
+position = Vector2(160, 150)
+scale = Vector2(3, 3)
+texture = ExtResource("2_rt2mm")
+flip_h = true
+
+[node name="Panic" type="Label" parent="." unique_id=354048637]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 20.0
+offset_right = 157.0
+offset_bottom = 59.0
+theme_override_colors/font_color = Color(0.3647059, 0.15294118, 0.3647059, 1)
+theme_override_colors/font_outline_color = Color(0.101960786, 0.10980392, 0.17254902, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_udstn")
+theme_override_font_sizes/font_size = 36
+text = "Panic"
+horizontal_alignment = 1
+
+[node name="King" type="Label" parent="." unique_id=1999207555]
+layout_mode = 0
+offset_left = 43.0
+offset_top = 70.0
+offset_right = 157.0
+offset_bottom = 109.0
+theme_override_colors/font_color = Color(1, 0.8039216, 0.45882353, 1)
+theme_override_colors/font_outline_color = Color(0.9372549, 0.49019608, 0.34117648, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_udstn")
+theme_override_font_sizes/font_size = 36
+text = "King"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=716421415]
+layout_mode = 0
+offset_left = 65.0
+offset_top = 140.0
+offset_right = 134.0
+offset_bottom = 166.0
+theme_override_fonts/font = ExtResource("2_udstn")
+text = "START"
+
+[node name="Menu music" type="AudioStreamPlayer" parent="." unique_id=628483560]
+stream = ExtResource("4_56bum")
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

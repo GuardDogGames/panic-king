@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://111x2xi5crh3"]
+
+[ext_resource type="Script" uid="uid://woughls0lhc6" path="res://Tiles/tiles.gd" id="1_ioyxh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5h11f"]
+radius = 7.0
+
+[node name="Tiles" type="Node2D" unique_id=1602205531]
+script = ExtResource("1_ioyxh")
+snap_time = 0.1
+push_distance = 15.0
+
+[node name="Faces" type="Sprite2D" parent="." unique_id=1745821896]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1837666789]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1899802034]
+visible = false
+shape = SubResource("CircleShape2D_5h11f")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

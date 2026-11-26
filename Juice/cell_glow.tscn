@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bmycv6psv0xuf"]
+
+[ext_resource type="Texture2D" uid="uid://df2p010bey8e" path="res://Juice/Cell Glow.png" id="1_1lyox"]
+
+[node name="CellGlow" type="Sprite2D" unique_id=900248933]
+modulate = Color(1, 1, 1, 0.39215687)
+texture = ExtResource("1_1lyox")

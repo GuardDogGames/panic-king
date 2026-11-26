@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dli4chmhnmbmp"]
+
+[ext_resource type="FontFile" uid="uid://dkkmxi4045g2i" path="res://Fonts/pixel.ttf" id="1_tcvai"]
+[ext_resource type="Script" uid="uid://d3qdvn0uyegu0" path="res://Juice/points_popup.gd" id="1_wgov4"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8km0h"]
+font = ExtResource("1_tcvai")
+font_size = 20
+font_color = Color(1, 0.802, 0.45999998, 1)
+outline_size = 2
+outline_color = Color(0.69, 0.24150002, 0.32372507, 1)
+
+[node name="Points popup" type="Label" unique_id=931085386]
+z_index = 1
+offset_right = 40.0
+offset_bottom = 23.0
+text = "20"
+label_settings = SubResource("LabelSettings_8km0h")
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("1_wgov4")

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bnquan0traw6j"]
+
+[ext_resource type="Texture2D" uid="uid://ce1ktxtha4fa7" path="res://Level/Gamebar Background.png" id="1_0t5sm"]
+[ext_resource type="Texture2D" uid="uid://sgf36bck34nd" path="res://Level/Gamebar.png" id="2_scrbt"]
+[ext_resource type="Texture2D" uid="uid://bvxcs7obhe202" path="res://Level/Gamebar Progress.png" id="3_xofqw"]
+[ext_resource type="Script" uid="uid://coeg8crgss8oq" path="res://Level/gamebar.gd" id="4_scrbt"]
+[ext_resource type="Texture2D" uid="uid://qx4gnr5jsjps" path="res://Level/Goldcheck.png" id="5_xofqw"]
+
+[node name="Gamebar" type="TextureProgressBar" unique_id=707882942]
+offset_right = 40.0
+offset_bottom = 40.0
+step = 0.01
+texture_under = ExtResource("1_0t5sm")
+texture_over = ExtResource("2_scrbt")
+texture_progress = ExtResource("3_xofqw")
+script = ExtResource("4_scrbt")
+drain_speed = 5.0
+
+[node name="GoldLine" type="Sprite2D" parent="." unique_id=1461697854]
+position = Vector2(28, 12)
+texture = ExtResource("5_xofqw")

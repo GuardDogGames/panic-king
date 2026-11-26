@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://yyu68viohn5h"]
+
+[ext_resource type="Texture2D" uid="uid://ct1fmh0qr3hm5" path="res://Level/Grid6x6.png" id="1_gqyk6"]
+[ext_resource type="Script" uid="uid://c5qcmd3rmsuvd" path="res://Level/main.gd" id="1_r23e8"]
+[ext_resource type="Texture2D" uid="uid://b32aastklyi45" path="res://Level/Tile Matching Background.png" id="2_c8g86"]
+[ext_resource type="PackedScene" uid="uid://bnquan0traw6j" path="res://Level/gamebar.tscn" id="3_eo7o3"]
+[ext_resource type="AudioStream" uid="uid://bo6jqok3fknv0" path="res://Sound/Tile_match sound.wav" id="5_c17l7"]
+[ext_resource type="AudioStream" uid="uid://c7yk3s7boihm1" path="res://Sound/Joker_tile sound.wav" id="6_c17l7"]
+[ext_resource type="FontFile" uid="uid://dkkmxi4045g2i" path="res://Fonts/pixel.ttf" id="7_76v5r"]
+[ext_resource type="AudioStream" uid="uid://cxlfsf1hruspr" path="res://Sound/Angel_match sound.wav" id="7_c17l7"]
+[ext_resource type="AudioStream" uid="uid://rasrx4wyfe0b" path="res://Sound/Tile creepy sounnd.wav" id="9_c17l7"]
+[ext_resource type="AudioStream" uid="uid://bmm1xqsx3lk6a" path="res://Sound/Win sound.wav" id="10_wt2cp"]
+[ext_resource type="AudioStream" uid="uid://da6if5yinho8c" path="res://Sound/Lose sound.wav" id="11_yo3sj"]
+
+[node name="Main" type="Node2D" unique_id=1362113826]
+script = ExtResource("1_r23e8")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1607882424]
+repeat_size = Vector2(16, 16)
+autoscroll = Vector2(-8, -8)
+
+[node name="Tile_background" type="TextureRect" parent="Parallax2D" unique_id=1615968593]
+offset_right = 232.0
+offset_bottom = 232.0
+texture = ExtResource("2_c8g86")
+stretch_mode = 1
+
+[node name="Grid6x6" type="Sprite2D" parent="." unique_id=1679903271]
+position = Vector2(100, 110)
+texture = ExtResource("1_gqyk6")
+
+[node name="Gamebar" parent="." unique_id=707882942 instance=ExtResource("3_eo7o3")]
+offset_left = 30.0
+offset_top = 5.0
+offset_right = 170.0
+offset_bottom = 27.0
+drain_speed = 1.0
+
+[node name="Tile_match_sound" type="AudioStreamPlayer" parent="." unique_id=1846070496]
+stream = ExtResource("5_c17l7")
+
+[node name="Joker_sound" type="AudioStreamPlayer" parent="." unique_id=2023885768]
+stream = ExtResource("6_c17l7")
+
+[node name="Angel_sound" type="AudioStreamPlayer" parent="." unique_id=1993674647]
+stream = ExtResource("7_c17l7")
+
+[node name="Result_label" type="Label" parent="." unique_id=1777878187]
+visible = false
+z_index = 2
+offset_top = 87.0
+offset_right = 200.0
+offset_bottom = 113.0
+theme_override_fonts/font = ExtResource("7_76v5r")
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="Result_band" type="ColorRect" parent="." unique_id=173903534]
+visible = false
+modulate = Color(0.101960786, 0.10980392, 0.17254902, 1)
+z_index = 1
+offset_top = 83.0
+offset_right = 200.0
+offset_bottom = 117.0
+
+[node name="Restart_button" type="Button" parent="." unique_id=1118848093]
+visible = false
+z_index = 1
+offset_left = 54.0
+offset_top = 130.0
+offset_right = 147.0
+offset_bottom = 156.0
+theme_override_fonts/font = ExtResource("7_76v5r")
+text = "RESTART"
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1199792906]
+stream = ExtResource("9_c17l7")
+volume_db = -6.0
+autoplay = true
+
+[node name="Win_sound" type="AudioStreamPlayer" parent="." unique_id=1883646990]
+stream = ExtResource("10_wt2cp")
+
+[node name="Lose_sound" type="AudioStreamPlayer" parent="." unique_id=2006630739]
+stream = ExtResource("11_yo3sj")
+
+[connection signal="pressed" from="Restart_button" to="." method="_on_restart_button_pressed"]

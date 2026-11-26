@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dmmmhj4piyr6c"]
+
+[ext_resource type="Script" uid="uid://c1f0kda8nd40j" path="res://Particles/face_burst.gd" id="1_x4r0w"]
+[ext_resource type="Texture2D" uid="uid://c2at8jk7xcfvo" path="res://Particles/Green mini.png" id="2_xld5c"]
+[ext_resource type="Texture2D" uid="uid://d22wenxhe8jte" path="res://Particles/Red mini.png" id="3_wk0hv"]
+[ext_resource type="Texture2D" uid="uid://bosbo1mhqvnn" path="res://Particles/Blue mini.png" id="4_h7ah7"]
+[ext_resource type="Texture2D" uid="uid://da8aik4dm6a3l" path="res://Particles/Light blue mini.png" id="5_pdlhb"]
+[ext_resource type="Texture2D" uid="uid://di02cjvaxch1p" path="res://Particles/Joker mini.png" id="6_jt0ow"]
+[ext_resource type="Texture2D" uid="uid://88x5yp1p882e" path="res://Particles/Angel mini.png" id="7_wk0hv"]
+
+[sub_resource type="Gradient" id="Gradient_lt2vu"]
+offsets = PackedFloat32Array(0, 0.6030702, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[node name="FaceBurst" type="CPUParticles2D" unique_id=760114758]
+emitting = false
+amount = 12
+lifetime = 0.8
+one_shot = true
+explosiveness = 1.0
+emission_shape = 6
+emission_ring_inner_radius = 2.0
+emission_ring_radius = 6.0
+spread = 0.0
+gravity = Vector2(0, 0)
+radial_accel_min = 80.0
+radial_accel_max = 80.0
+color_ramp = SubResource("Gradient_lt2vu")
+script = ExtResource("1_x4r0w")
+face_textures = Array[Texture2D]([ExtResource("2_xld5c"), ExtResource("3_wk0hv"), ExtResource("4_h7ah7"), ExtResource("5_pdlhb"), ExtResource("6_jt0ow"), ExtResource("7_wk0hv")])
